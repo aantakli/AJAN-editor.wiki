@@ -1,1 +1,14 @@
-...
+# Agent Template
+
+An Agent-Template is a collection of [[Behaviors| Behaviors]], [[Endpoints | Endpoints]], [[Events | Events]] and [[Goals| Goals]]. Your Agent will behave according to those you configure here. 
+
+## UI
+[[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Main%20Page.png|alt=Agent Template]]
+
+1. [[URI | Agents-Tab#URI]]
+2. The name of your Agent _(can be any String)_
+3. A single already defined [[Initial Behavior| Behaviors#Initial Behavior]] 
+4. A single already defined [[Final Behavior | Behaviors#Final Behavior]] 
+5. A list of one or more [[Behaviors | Behaviors]]
+6. A list of one or more [[Events | Events]] and [[Goals| Goals]] **! Note that your Events/Goals are set correctly or your template won't instantiate** 
+7. A list of one or more [[Endpoints | Endpoints]] **! Note that your Endpoints are set correctly or your template won't instantiate** 
