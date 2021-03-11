@@ -7,7 +7,7 @@
     * [Events](https://github.com/aantakli/AJAN-editor/wiki/Events)
     * [Goals](https://github.com/aantakli/AJAN-editor/wiki/Goals)
   * Instances
-  * Files
+  * [Files](https://github.com/aantakli/AJAN-editor/wiki/Agent-Files)
 * Domain Tab
 * [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
 * Actions Tab
