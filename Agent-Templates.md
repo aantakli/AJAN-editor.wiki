@@ -1,4 +1,4 @@
-# Agent Template
+## General
 
 An Agent-Template is a collection of [[Behaviors| Behaviors]], [[Endpoints | Endpoints]], [[Events | Events]] and [[Goals| Goals]]. Your Agent will behave according to those you configure here. 
 
