@@ -1,4 +1,5 @@
 * [Home](https://github.com/aantakli/AJAN-editor/wiki)
+* [Homepage](https://github.com/aantakli/AJAN-editor/wiki/Homepage)
 * [Agents Tab](https://github.com/aantakli/AJAN-editor/wiki/Agents-Tab)
   * Templates
     * [Agent Templates](https://github.com/aantakli/AJAN-editor/wiki/Agent-Templates)
