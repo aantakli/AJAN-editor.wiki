@@ -10,16 +10,10 @@ The general purpose of this tab is to configure and instantiate AJAN Agents.
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Icons/Edit%20Icon.png" width="25" height="25"> Lets you edit the corresponding text field
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Icons/Save%20Icon.png" width="25" height="25"> Lets you download the current Element as a `.ttl` file
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Icons/Delete%20Icon.png" width="25" height="25"> Deletes the current Element permanently
-
+* <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Example%20Dropdown.png" height="40"> Example for Dropdown used for single select elements
+* <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Example%20Select.png" height="40"> Example for Selection used for multi select elements
 #### URI
 The URI is the Endpoint to the RDF Storage where your Agent Data is stored. It also serves as a unique identifier for the element.
 
-## Table of contents
-* Templates *(Used to edit/create Agent-Templates and its components)*
-  * [Agent Templates](https://github.com/aantakli/AJAN-editor/wiki/Agent-Templates)
-  * [Behaviors](https://github.com/aantakli/AJAN-editor/wiki/Behaviors)
-  * [Endpoints](https://github.com/aantakli/AJAN-editor/wiki/Endpoints)
-  * [Events](https://github.com/aantakli/AJAN-editor/wiki/Events)
-  * [Goals](https://github.com/aantakli/AJAN-editor/wiki/Goals)
-* Instances
-* Files
+## What is a Repository?
+A Repository is a collection of multiple Agent-Templates and their respective behaviors, endpoints, events and goals. Here everything concerning a specific project is stored here.
