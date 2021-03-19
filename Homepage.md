@@ -13,4 +13,5 @@ You have two options, either to create a new Repository or start working on an a
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Landingpage/Icons/Upload.png" width="25" height="25"> [TODO] Upload
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Landingpage/Icons/Edit.png" width="25" height="25"> Edit the current Triplestore Name as well as the current [[URI | Agents-Tab#URI]]
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Landingpage/Icons/Delete.png" width="25" height="25"> Remocve the current triplestore from the list of known triplestore.
+
 *Click anywhere on the entry to get into the AJAN-Editor interface for that triplestore*
