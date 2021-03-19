@@ -9,6 +9,7 @@ Works similar to the general Behavior, but has no triggers, as it only gets trig
 
 ## UI
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Behaviors.png|alt=Agent Template]]
+*Everything marked in red is mandatory, everything marked in orange is optional*
 1. [[URI | Agents-Tab#URI]]
 2. The name of the behavior _(can be any String)_
 3. Define an additional Type for your RDF Graph *(Only needed for general Behavior)*
