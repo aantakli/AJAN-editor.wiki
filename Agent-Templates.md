@@ -1,6 +1,6 @@
 ## General
 
-An Agent-Template is a collection of [[Behaviors| Behaviors]], [[Endpoints | Endpoints]], [[Events | Events]] and [[Goals| Goals]]. Your Agent will behave according to those you configure here. 
+An Agent-Template is a collection of [[Behaviors| Behaviors]], [[Endpoints | Endpoints]], [[Events | Events]] and [[Goals| Goals]]. Your Agent will behave according to those you configure here. To get a deeper technical understanding on what an Agent-Template is, have a look at the [AJAN-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/2-AJAN-Agent-Template).
 
 ## UI
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Main%20Page.png|alt=Agent Template]]
