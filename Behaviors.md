@@ -1,5 +1,5 @@
 ## General
-AJAN knows three types of Behaviors, the general Behavior, [Initial Behavior](#Initial-Behavior) and [Final Behavior](#Final-Behavior). In general behaviors define what your Agent will do under certain conditions.
+AJAN knows three types of Behaviors, the general Behavior, [Initial Behavior](#Initial-Behavior) and [Final Behavior](#Final-Behavior). In general behaviors define what your Agent will do under certain conditions. To get a deeper technical understanding on what a behavior is, have a look at the [AJAN-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/3-SPARQL-Behavior-Tree).
 
 ## Initial Behavior
 Works similar to the general Behavior, but has no triggers, as it only gets triggered on Agent creation.
