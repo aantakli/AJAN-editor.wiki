@@ -1,4 +1,5 @@
 ## General
+An endpoint is an HTTP/POST endpoint through which an initiated agent can receive RDF messages to forward them to a behavior for further processing via a generated event.
 
 ## UI
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Endpoints.png|alt=Endpoints]]
