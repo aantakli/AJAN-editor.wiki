@@ -16,4 +16,4 @@ The general purpose of this tab is to configure and instantiate AJAN Agents.
 The URI is the Endpoint to the RDF Storage where your Agent Data is stored. It also serves as a unique identifier for the element.
 
 ## What is a Repository?
-A Repository is a collection of multiple Agent-Templates and their respective behaviors, endpoints, events and goals. Here everything concerning a specific project is stored here.
+A Repository is a single RDF data store which contains various configuration information, e.g. a collection of multiple Agent-Templates and their respective behaviors, endpoints, events and goals. Here everything concerning a specific project is stored.
