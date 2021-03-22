@@ -5,5 +5,5 @@ Events are used to carry data between [[Behaviors| Behaviors]] and [[Endpoints |
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Goals.png|alt=Events]]
 1. [[URI | Agents-Tab#URI]]
 2. The name of the Event _(can be any String)_
-3. Variables store RDF-Graphs used for by the End-Conditions 
-4. End-Conditions need to be fulfilled in order to reach the goal
+3. Variables store RDF-Graphs used by SPARQL-BTs to read out incomming Goal information and by End-Conditions 
+4. End-Conditions (SPARQL-ASK query) need to be fulfilled in order to reach the goal
