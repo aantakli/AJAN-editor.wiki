@@ -1,5 +1,5 @@
 ## General
-An endpoint is an HTTP/POST endpoint through which an initiated agent can receive RDF messages to forward them to a behavior for further processing via a generated event. To get a deeper technical understanding on what a endpoint is, have a look at the AJAN-Service Documentation.
+An endpoint is an HTTP/POST endpoint through which an initiated agent can receive RDF messages to forward them to a behavior for further processing via a generated event. To get a deeper technical understanding on what a endpoint is, have a look at the [AJAN-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/3-SPARQL-Behavior-Tree).
 
 ## UI
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Endpoints.png|alt=Endpoints]]
