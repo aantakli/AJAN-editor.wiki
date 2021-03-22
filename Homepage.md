@@ -7,7 +7,7 @@ You have two options, either to create a new Repository or start working on an a
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Landingpage/Add%20Triplestore.png|alt=Add Triplestore]]
 * The Triplestore Name can be any Name. It is used to easily identify your Triplestore
 * The [[URI | Agents-Tab#URI]] is the Http-Endpoint to the RDF Storage where your Agent Data is stored. If could look similar to this `http://localhost:8090/rdf4j/repositories/`
-*After creation you will find the newly created Triplestore under "Choose existing Triplestore"
+*After creation you will find the newly created Triplestore under "Choose existing Triplestore"*
 ### Editing an existing Repository/Start working on it (Choose existing Triplestore)
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Landingpage/Added%20Triplestore.png|alt=Added Triplestore]]
 * <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Landingpage/Icons/Upload.png" width="25" height="25"> [TODO] Upload
