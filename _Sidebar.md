@@ -11,7 +11,7 @@
   * [Files](https://github.com/aantakli/AJAN-editor/wiki/Agent-Files)
 * Domain Tab
 * [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
-* Actions Tab
+* [Actions Tab](https://github.com/aantakli/AJAN-editor/wiki/Actions)
 * Queries Tab
 * [Definitions Tab](https://github.com/aantakli/AJAN-editor/wiki/Definitions)
   * [Vocabulary](https://github.com/aantakli/AJAN-editor/wiki/Vocabulary)
