@@ -13,4 +13,4 @@
 * [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
 * Actions Tab
 * Queries Tab
-* Definitions Tab
+* [Definitions Tab](https://github.com/aantakli/AJAN-editor/wiki/Definitions)
