@@ -14,3 +14,7 @@
 * Actions Tab
 * Queries Tab
 * [Definitions Tab](https://github.com/aantakli/AJAN-editor/wiki/Definitions)
+  *[Vocabulary](https://github.com/aantakli/AJAN-editor/wiki/Vocabulary)
+  *[Snippets](https://github.com/aantakli/AJAN-editor/wiki/Snippets)
+  *[Templates](https://github.com/aantakli/AJAN-editor/wiki/Templates)
+  *[Queries](https://github.com/aantakli/AJAN-editor/wiki/Queries)
