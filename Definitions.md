@@ -9,6 +9,3 @@
 4. [[Templates | Templates]]
 5. [[Queries | Queries]] 
 6. Currently no purpose and will be removed down the line
-
-
-
