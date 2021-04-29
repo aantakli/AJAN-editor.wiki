@@ -12,7 +12,7 @@
 * Domain Tab
 * [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
 * [Actions Tab](https://github.com/aantakli/AJAN-editor/wiki/Actions)
-* Queries Tab
+* [Queries Tab] (https://github.com/aantakli/AJAN-editor/wiki/Queries-Tab)
 * [Definitions Tab](https://github.com/aantakli/AJAN-editor/wiki/Definitions)
   * [Vocabulary](https://github.com/aantakli/AJAN-editor/wiki/Vocabulary)
   * [Snippets](https://github.com/aantakli/AJAN-editor/wiki/Snippets)
