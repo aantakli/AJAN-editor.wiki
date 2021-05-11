@@ -6,11 +6,11 @@ Create running Instances of your Agent-Templates.
 1. Add a new Agent Instance [here](#adding-an-instance)
 2. List of existing Instances
 3. [[URI | Agents-Tab#URI]] 
-4. [[URI | Agents-Tab#URI]] Endpoint of the template of the Agent
+4. [[URI | Agents-Tab#URI]] Unique Identifier of the template of the Agent
 5. [[URI | Agents-Tab#URI]] Endpoint of the Knowledge of the Agent
-6. List of all behaviors this Agent has
+6. List of all behaviors this Agent has [TODO State Button]
 7. Output of the Agent
-8. SparkQL Query input
+8. RDF text/turtle input for testing different behaviors
 
 ## Adding an Instance
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Add%20Modal.png|alt=Add Modal]]
