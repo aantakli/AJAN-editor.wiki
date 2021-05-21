@@ -1,6 +1,3 @@
-## General
-[TODO]
-
 ## UI
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Definitions%20General%20Overview.png|alt=Definitions Overview]]
 1. Overview gives you a list of all existing [[Vocabularies | Vocabulary]], [[Snippets| Snippets]], [[Templates | Templates]] and [[Queries | Queries]]
