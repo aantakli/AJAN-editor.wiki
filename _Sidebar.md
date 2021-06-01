@@ -11,7 +11,7 @@
   * [Files](https://github.com/aantakli/AJAN-editor/wiki/Agent-Files)
 * Domain Tab
   * <details>
-        <summary>Leaves</summary>
+        <summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaves</a></summary>
         <br>
         <ul>
           <li> <a href="https://github.com/aantakli/AJAN-editor/wiki/Leaf-AbortInstruction">AbortInstruction</a> </li>
