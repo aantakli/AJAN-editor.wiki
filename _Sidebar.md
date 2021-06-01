@@ -10,15 +10,15 @@
   * [Instances](https://github.com/aantakli/AJAN-editor/wiki/Instances)
   * [Files](https://github.com/aantakli/AJAN-editor/wiki/Agent-Files)
 * Domain Tab
+* [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
   * <details>
-        <summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaves</a></summary>
+        <summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaf-Nodes</a></summary>
         <br>
         <ul>
           <li> <a href="https://github.com/aantakli/AJAN-editor/wiki/Leaf-AbortInstruction">AbortInstruction</a> </li>
           <li> Action </li>
         </ul>
       </details>
-* [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
 * [Actions Tab](https://github.com/aantakli/AJAN-editor/wiki/Actions)
 * [Queries Tab](https://github.com/aantakli/AJAN-editor/wiki/Queries-Tab)
 * [Definitions Tab](https://github.com/aantakli/AJAN-editor/wiki/Definitions)
