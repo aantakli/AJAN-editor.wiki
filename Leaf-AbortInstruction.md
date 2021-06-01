@@ -5,5 +5,5 @@ Description of the Leaf
 ## UI
 (Optional) Screenshot if it has custom fields
 
-## RDF Representation
+## Node Definition
 RDF Codeblock
