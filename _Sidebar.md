@@ -11,6 +11,7 @@
   * [Files](https://github.com/aantakli/AJAN-editor/wiki/Agent-Files)
 * Domain Tab
 * [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
+  * [UI](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab-UI)
   * <details>
         <summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaf-Nodes</a></summary>
         <br>
