@@ -11,9 +11,56 @@
 3. Sort will rearrange the currently selected graph. See <a href="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/Gifs%20Unedited/sorting.gif" target="_blank">here</a> for a better understanding. 
 4. Save you current modifications to the selected graph
 5. Deletes the currently selected graph
-6. Restores the currently selected graph after you modified it
+6.  Restores the currently selected graph after you modified it
 ## Graph Manipulation
+In this sidebar you can select the graph you want to work on. You can also drag and drop new components into the currently selected graph, more on that [here](#graph).
+Each of the headings is clickable in collapses into a dropdown to reveal or hide its components.
 
+[[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Collapsed%20Gaph%20Manipulation.png|alt=Graph Manipulation Labeled]]
+
+1. Here you can select the graph you want to work on. All graphs already created will appear here. After you created a new graph and reloaded the page, the newly added graph will appear here as well.
+2. Here all [Composites](#header) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
+3. Here all [Decorators](#header) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
+4. Here all [Leaves](https://github.com/aantakli/AJAN-editor/wiki/Leaves) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
+5. Here all Graphs you will be listed again to select them as nodes in the currently selected graph. They can be draged and dropped into you current graph. More on that [here](#graph)
 ## Graph
+Any graph can be modified and interacted with in multiple ways. All of which will be explained with the help of GIFs simply open one of the following dropdowns to get a preview of how it will look like in the Editor.
+<details>
+  <summary>Panning</summary>
+  [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Gifs%20Unedited/panning.gif|alt=Panning]]
+</details>
 
-##Properties
+
+To move your graph around in the editor without moving any parts of it, click on any available whitespace next to your graph, hold the left mouse button activated and move your mouse around. The graph will follow your mouses movements.
+<details>
+  <summary>Zooming</summary>
+  [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Gifs%20Unedited/zooming.gif|alt=Zooming]]
+</details>
+
+
+To zoom in and out of your graph, use your mouses srollwheel. Scrolling upwards will zoom into the graph, scrolling downwards will zoom out of the graph. Whilst zooming in, it will take you cursors position as the center of scrolling. This can make navigating a large graph easier than panning around the graph. Just zoom a bit out, hover your cursor above the part you will focus on next and zoom in again.
+<details>
+  <summary>Selecting</summary>
+  [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Gifs%20Unedited/selecting.gif|alt=Selecting]]
+</details>
+
+
+To select a single item in the graph editor just left click it. You can select any element in the editor, including edges between different nodes. Depending on what you have selected the [properties sidepanel](#properties) will change.
+To select multiple elements at once, you can hold down <kbd>Ctrl</kbd> and click on the elements you want to select. You can also deselect an already selected element, when trying to select multiple elements, by clicking it again.
+You can also select multiple elements in an area, if you hold <kbd>Ctrl</kbd> and the left mouse button at once and drag over the desired area. 
+To deselect everyting just click on any available whitespace next to the graph
+<details>
+  <summary>Adding, deleting and rearranging</summary>
+  [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Gifs%20Unedited/adding+deleting.gif|alt=Adding, Deleting, rearranging]]
+</details>
+
+
+To add a new node to the graph, search the desired element in the [graph manipulation](#graph-manipulation) sidebar, click and hold the left mouse button and drag it into the graph editor area, then release the left mouse button.
+
+To add a new edge between to nodes hover over the starting node. You will notice a purple circle appearing on the node, hover it and click and hold your left mouse button and move it over the node you want to connect to, than release the left mouse button.
+
+To delete an element just select it and press <kbd>Ctrl</kbd>. You can also delete multiple elements at once, if you select all of them and hit <kbd>Ctrl</kbd>
+
+To rearrange an element just click it and hold the left mouse button and move your cursor to the desired place and release the left mouse button. You can also rearrange multiple elements at once, just select the desired elements, click and hold one of them and drag them to the desired place.
+
+## Properties
