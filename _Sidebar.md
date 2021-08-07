@@ -38,9 +38,26 @@
             </details>
           </li>
           <li>
-            <details><summary>Decorators</summary>
+            <details><summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Decorators">Decorators</a></summary>
               <ul>
-                <li>Test</li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/Inverter">Inverter</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/IsFailing">IsFailing</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/IsSucceeding">IsSucceeding</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/Repeater">Repeater</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/UntilFail">UntilFail</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/UntilSuccess">UntilSuccess</a>
+                </li>
               </ul>
             </details>
           </li>
