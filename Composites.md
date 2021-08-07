@@ -1,3 +1,11 @@
 ## List of Composites
- * <a href="https://github.com/aantakli/AJAN-editor/wiki/Leaf-AbortInstruction"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Behaviors/Leaves/AbortInstruction.png" width="200"></a>
-   <br>short description about the leave
+ * <a href="https://github.com/aantakli/AJAN-editor/wiki/Executor"><img src="" width="200"></a>
+   <br>Executor
+ * <a href="https://github.com/aantakli/AJAN-editor/wiki/Parallel"><img src="" width="200"></a>
+   <br>Parallel
+ * <a href="https://github.com/aantakli/AJAN-editor/wiki/PrioParallel"><img src="" width="200"></a>
+   <br>PrioParallel
+ * <a href="https://github.com/aantakli/AJAN-editor/wiki/Priority"><img src="" width="200"></a>
+   <br>Priority
+ * <a href="https://github.com/aantakli/AJAN-editor/wiki/Sequence"><img src="" width="200"></a>
+   <br>Sequence
