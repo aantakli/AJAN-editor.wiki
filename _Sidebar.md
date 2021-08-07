@@ -17,7 +17,7 @@
         <br>
         <ul>
           <li>
-            <details><summary>Composites</summary>
+            <details><summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Composites">Composites</a></summary>
               <ul>
                 <li>Test</li>
               </ul>
