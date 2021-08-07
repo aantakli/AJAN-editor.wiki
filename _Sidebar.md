@@ -13,11 +13,32 @@
 * [Behaviors Tab](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab)
   * [UI](https://github.com/aantakli/AJAN-editor/wiki/Behaviors-Tab-UI)
   * <details>
-        <summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaf-Nodes</a></summary>
+        <summary>Components</summary>
         <br>
         <ul>
-          <li> <a href="https://github.com/aantakli/AJAN-editor/wiki/Leaf-AbortInstruction">AbortInstruction</a> </li>
-          <li> Action </li>
+          <li>
+            <details><summary>Composites</summary>
+              <ul>
+                <li>Test</li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details><summary>Decorators</summary>
+              <ul>
+                <li>Test</li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details><summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaves</a></summary>
+              <ul>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/Leaf-AbortInstruction">AbortInstruction</a>
+                </li>
+              </ul>
+            </details>
+          </li>
         </ul>
       </details>
 * [Actions Tab](https://github.com/aantakli/AJAN-editor/wiki/Actions)
