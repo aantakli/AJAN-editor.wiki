@@ -19,7 +19,21 @@
           <li>
             <details><summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Composites">Composites</a></summary>
               <ul>
-                <li>Test</li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/Executor">Executor</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/Parallel">Parallel</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/PrioParallel">PrioParallel</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/Priority">Priority</a>
+                </li>
+                <li>
+                  <a href="https://github.com/aantakli/AJAN-editor/wiki/Sequence">Sequence</a>
+                </li>
               </ul>
             </details>
           </li>
