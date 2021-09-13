@@ -65,6 +65,27 @@
             <details><summary><a href="https://github.com/aantakli/AJAN-editor/wiki/Leaves">Leaves</a></summary>
               <ul>
                 <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/Action">Action</a>
+                </li>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/Evaluate">Evaluate</a>
+                </li>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/HandleEvent">HandleEvent</a>
+                </li>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/LoadBehavior">LoadBehavior</a>
+                </li>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/ProduceEvent">ProduceEvent</a>
+                </li>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/QueryDomain">QueryDomain</a>
+                </li>
+                <li>
+                   <a href="https://github.com/aantakli/AJAN-editor/wiki/Wait">Wait</a>
+                </li>
+                <li>
                    <a href="https://github.com/aantakli/AJAN-editor/wiki/Leaf-AbortInstruction">AbortInstruction</a>
                 </li>
               </ul>
