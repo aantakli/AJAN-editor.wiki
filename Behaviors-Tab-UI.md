@@ -59,7 +59,7 @@ To add a new node to the graph, search the desired element in the [graph manipul
 
 To add a new edge between to nodes hover over the starting node. You will notice a purple circle appearing on the node, hover it and click and hold your left mouse button and move it over the node you want to connect to, than release the left mouse button.
 
-To delete an element just select it and press <kbd>Ctrl</kbd>. You can also delete multiple elements at once, if you select all of them and hit <kbd>Ctrl</kbd>
+To delete an element just select it and press <kbd>del</kbd>. You can also delete multiple elements at once, if you select all of them and hit <kbd>del</kbd>
 
 To rearrange an element just click it and hold the left mouse button and move your cursor to the desired place and release the left mouse button. You can also rearrange multiple elements at once, just select the desired elements, click and hold one of them and drag them to the desired place.
 
