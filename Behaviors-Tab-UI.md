@@ -19,8 +19,8 @@ Each of the headings is clickable in collapses into a dropdown to reveal or hide
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Collapsed%20Gaph%20Manipulation.png|alt=Graph Manipulation Labeled]]
 
 1. Here you can select the graph you want to work on. All graphs already created will appear here. After you created a new graph and reloaded the page, the newly added graph will appear here as well.
-2. Here all [Composites](#header) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
-3. Here all [Decorators](#header) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
+2. Here all [Composites](https://github.com/aantakli/AJAN-editor/wiki/Composites) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
+3. Here all [Decorators](https://github.com/aantakli/AJAN-editor/wiki/Decorators) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
 4. Here all [Leaves](https://github.com/aantakli/AJAN-editor/wiki/Leaves) will be listed. They can be draged and dropped into you current graph. More on that [here](#graph)
 5. Here all Graphs you will be listed again to select them as nodes in the currently selected graph. They can be draged and dropped into you current graph. More on that [here](#graph)
 ## Graph
@@ -64,3 +64,4 @@ To delete an element just select it and press <kbd>del</kbd>. You can also delet
 To rearrange an element just click it and hold the left mouse button and move your cursor to the desired place and release the left mouse button. You can also rearrange multiple elements at once, just select the desired elements, click and hold one of them and drag them to the desired place.
 
 ## Properties
+Here you can edit the properties of the respective [Composite](https://github.com/aantakli/AJAN-editor/wiki/Composites), [Decorator](https://github.com/aantakli/AJAN-editor/wiki/Decorators) or [leaf](https://github.com/aantakli/AJAN-editor/wiki/Leaves). They differ from one component to another, for more information on the specific properties of a component please refer to the specific page of the component.
