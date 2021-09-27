@@ -1,5 +1,6 @@
 ## General
 A parallel composite task handles "concurrent" behaviors. It's a special branch task that runs all children when stepped.
+The Parallel Composite in Ajan acts on the __Sequence policy__. If you want to use the __Selector policy__ please visit [PrioParallel](https://github.com/aantakli/AJAN-editor/wiki/PrioParallel)
 
 Further explanation on this Composite can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/Standard-BT-Nodes#sparql-bt-parallel-standardbtnodes-plugin) and in the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#parallel)
 
