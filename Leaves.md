@@ -21,3 +21,5 @@
  * *Class* - Category of the Leaf in the Graph. In this case always __Leaf__ (Not editable)
  * *Type* - Type of the Leaf in the Graph. (Not editable)
  * *Description* - Description of what purpose this Leaf serves. Can be any String
+
+## Editor
