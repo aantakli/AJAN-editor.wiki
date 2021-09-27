@@ -12,3 +12,11 @@ Many of the concepts of the Composites listed below are based on the ideas and c
    <br>Priority
  * <a href="https://github.com/aantakli/AJAN-editor/wiki/Sequence"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Sequence.png" width="40"></a>
    <br>Sequence
+
+## Base Properties UI
+![Composite Base Properties](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Composite_base.png "Composite Base Properties")
+ * *Label* - Name of the respective Composite
+ * *URI* - Unique identifier for the element and place of storage within the triplestore (Not editable)
+ * *Class* - Category of the Leaf in the Graph. In this case always __Composite__ (Not editable)
+ * *Type* - Type of the Leaf in the Graph. (Not editable)
+ * *Description* - Description of what purpose this Composite serves. Can be any String
