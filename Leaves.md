@@ -13,3 +13,11 @@
    <br>QueryDomain
  * <a href="https://github.com/aantakli/AJAN-editor/wiki/Wait"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Wait.png" width="60"></a>
    <br>Wait
+
+## Base Properties UI
+![Leaves Base Properties](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Leaf_base.png "Leaves Base Properties")
+ * *Label* - Name of the respective Leaf
+ * *URI* - Unique identifier for the element and place of storage within the triplestore (Not editable)
+ * *Class* - Category of the Leaf in the Graph. In this case always __Leaf__ (Not editable)
+ * *Type* - Type of the Leaf in the Graph. (Not editable)
+ * *Description* - Description of what purpose this Leaf serves. Can be any String
