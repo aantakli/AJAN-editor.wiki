@@ -7,6 +7,6 @@ Further explanation on this Leaf can be found in the [Ajan-Service Documentation
 ## UI
 Contains [Leaf Base UI](https://github.com/aantakli/AJAN-editor/wiki/Leaves#base-properties-ui) 
 
-![Additional QueryDomain UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/QueryDomain_Properties.png "Additional QueryDomain UI")
+![Additional Wait UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Wait_Properties.png "Additional Wait UI")
 
  * *Milliseconds* - Time im Milliseconds the program should halt.
