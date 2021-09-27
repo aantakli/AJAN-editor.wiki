@@ -1,9 +1,9 @@
 ## General
-Description of the Leaf
+The UntilFail Decorator will repeat the wrapped task until that task fails, which makes this decorator succeed.
+
+Further explanation on this Decorator can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/Standard-BT-Nodes#sparql-bt-until-fail-standardbtnodes-plugin) and in the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#decorator)
+
 
 
 ## UI
-(Optional) Screenshot if it has custom fields
-
-## Node Definition
-RDF Codeblock
+Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Decorators#base-properties-ui) 
