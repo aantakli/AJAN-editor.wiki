@@ -1,9 +1,16 @@
 ## General
-Description of the Leaf
+The Repeater will repeat the wrapped task a certain number of times, possibly infinite. This task always succeeds when reaches the specified number of repetitions.
+
+Further explanation on this Composite can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#sparql-bt-repeater) and in the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#decorator)
+
 
 
 ## UI
-(Optional) Screenshot if it has custom fields
+Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Decorators#base-properties-ui)
 
-## Node Definition
-RDF Codeblock
+![Additional Repeater UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Decorators/Repeater_Properties.png "Repeater Executor UI")
+ * *Set Times*
+   * *Value* - Number Input. Repeats the Task this many times.
+   * *Select Query: ? intValue*
+      * *Origin Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase should be used for the following Query 
+      * *Query* - RDF Query which will be executed by this Decorator an example can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#example-in-turtlerdf-comments-strat-with--1)
