@@ -1,9 +1,12 @@
 ## General
-Description of the Leaf
+A parallel composite task handles "concurrent" behaviors. It's a special branch task that runs all children when stepped.
+
+Further explanation on this Composite can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/Standard-BT-Nodes#sparql-bt-parallel-standardbtnodes-plugin) and in the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#parallel)
+
 
 
 ## UI
-(Optional) Screenshot if it has custom fields
+Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Composites#base-properties-ui) 
 
-## Node Definition
-RDF Codeblock
+![Additional Parallel UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Parallel_Properties.png "Additional Parallel UI")
+ * *Join* - Toggle. If ticked the Composite will act as a __Join orchestrator__. If not ticked it will act as a __Resume orchestrator__. Please consult the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#parallel) for more information on orchestartors.
