@@ -1,5 +1,5 @@
 ## General
-Is true is wrapped Task is currently failing.
+Is true is wrapped Task is currently failing and false if otherwise.
 
 Further explanation on this Composite can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/Standard-BT-Nodes#sparql-bt-isfailing-standardbtnodes-plugin).
 
