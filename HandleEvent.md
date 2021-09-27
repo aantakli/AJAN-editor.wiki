@@ -1,7 +1,7 @@
 ## General
 Simulates all following nodes and saves the results.
 
-Further explanation on this Leaf can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Leaf-Nodes#sparql-bt-evaluate).
+Further explanation on this Leaf can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Events#sparql-bt-handle-event).
 
 
 
