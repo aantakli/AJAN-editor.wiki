@@ -1,5 +1,6 @@
 ## General
-Executes RDF based on a child node RDF knowledge
+Executes RDF based on a child node RDF knowledge.
+
 Further explanation on this Composite can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#sparql-bt-executor)
 
 
