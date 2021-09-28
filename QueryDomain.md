@@ -1,5 +1,5 @@
 ## General
-Receives a HTTP GET Endpoint which should provide a valid RDF answer.
+Queries an HTTP GET endpoint, which should return a valid RDF response.
 
 Further explanation on this Leaf can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#sparql-bt-load-behavior). TODO
 
