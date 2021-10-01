@@ -10,7 +10,8 @@ Further explanation on this Composite can be found in the [Ajan-Service Document
 ## UI
 Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Composites#base-properties-ui) 
 
-![Additional Executor UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Executor_Properties.png "Additional Executor UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Executor_Properties.png" width="600" alt="Additional Executor UI">
+
  * *Sequence* - TODO André
  * *Select Child*
    * *Value* - Number Input. Selects the N<sup>th</sup> predecessor als the child for this Composite
