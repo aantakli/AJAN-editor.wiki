@@ -10,7 +10,8 @@ Further explanation on this Decorator can be found in the [Ajan-Service Document
 ## UI
 Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Decorators#base-properties-ui)
 
-![Additional Repeater UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Decorators/Repeater_Properties.png "Repeater Executor UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Decorators/Repeater_Properties.png" width="600" alt="Repeater Executor UI">
+
  * *Set Times*
    * *Value* - Number Input. Repeats the Task this many times.
    * *Select Query: ? intValue*
