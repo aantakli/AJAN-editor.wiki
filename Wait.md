@@ -9,6 +9,6 @@ Further explanation on this Leaf can be found in the [Ajan-Service Documentation
 ## UI
 Contains [Leaf Base UI](https://github.com/aantakli/AJAN-editor/wiki/Leaves#base-properties-ui) 
 
-![Additional Wait UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Wait_Properties.png "Additional Wait UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Wait_Properties.png" width="600" alt="Additional Wait UI">
 
  * *Milliseconds* - Time im Milliseconds the program should halt.
