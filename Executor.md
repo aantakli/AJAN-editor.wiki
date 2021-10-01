@@ -1,4 +1,6 @@
 ## General
+<a href="https://github.com/aantakli/AJAN-editor/wiki/Executor"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Executor.png" width="80"></a>
+
 Executes RDF based on a child node RDF knowledge.
 
 Further explanation on this Composite can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#sparql-bt-executor)
