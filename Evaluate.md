@@ -1,4 +1,6 @@
 ## General
+<a href="https://github.com/aantakli/AJAN-editor/wiki/Evaluate"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Evaluate.png" width="200"></a>
+
 Simulates all following nodes and saves the results.
 
 Further explanation on this Leaf can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Leaf-Nodes#sparql-bt-evaluate).
