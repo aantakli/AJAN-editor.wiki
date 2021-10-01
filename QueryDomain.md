@@ -1,4 +1,6 @@
 ## General
+<a href="https://github.com/aantakli/AJAN-editor/wiki/QueryDomain"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/QueryDomain.png" width="200"></a>
+
 Queries an HTTP GET endpoint, which should return a valid RDF response.
 
 Further explanation on this Leaf can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#sparql-bt-load-behavior). TODO
