@@ -10,7 +10,8 @@ Further explanation on this Leaf can be found in the [Ajan-Service Documentation
 ## UI
 Contains [Leaf Base UI](https://github.com/aantakli/AJAN-editor/wiki/Leaves#base-properties-ui) 
 
-![Additional Evaluate UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Evaluate_Properties.png "Additional Evaluate UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Evaluate_Properties.png" width="600" alt="Additional Evaluate UI">
+
  * *Target Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase the result of this action should be saved in
  * *Query* - List of all Queries for this simulation. New Queries can be added by clicking on the __green *"+"*__ and existing ones can be deleted by clicking the __red *"-"*__. If you want to edit the Query click <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Icons/Edit%20Icon.png" width="25" height="25">. If you want to learn more about this Editor read more about it [here](https://github.com/aantakli/AJAN-editor/wiki/Leaves#editor)
     * *Construct Query*
