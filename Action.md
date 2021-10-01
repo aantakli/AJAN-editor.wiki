@@ -10,7 +10,8 @@ Further explanation on this Leaf can be found in the [Ajan-Service Documentation
 ## UI
 Contains [Leaf Base UI](https://github.com/aantakli/AJAN-editor/wiki/Leaves#base-properties-ui) 
 
-![Additional Action UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Action_Properties.png "Additional Action UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/Action_Properties.png" width="600" alt="Additional Action UI">
+
  * *Definition* - Dropdown which lets you select the action this Leaf should represent. The dropdown lists all previously created [actions](https://github.com/aantakli/AJAN-editor/wiki/Actions)
  * *Target Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase the result of this action should be saved in
  * *Evaluate IO* - TODO André
