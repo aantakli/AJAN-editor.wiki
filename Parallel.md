@@ -11,5 +11,6 @@ Further explanation on this Composite can be found in the [Ajan-Service Document
 ## UI
 Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Composites#base-properties-ui) 
 
-![Additional Parallel UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Parallel_Properties.png "Additional Parallel UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Parallel_Properties.png" width="600" alt="Additional Parallel UI">
+
  * *Join* - Toggle. If ticked the Composite will act as a __Join orchestrator__. If not ticked it will act as a __Resume orchestrator__. Please consult the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#parallel) for more information on orchestartors.
