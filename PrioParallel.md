@@ -1,4 +1,6 @@
 ## General
+<a href="https://github.com/aantakli/AJAN-editor/wiki/PrioParallel"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/PrioParallel.png" width="80"></a>
+
 A PrioParallel Composite task handles "concurrent" behaviors. It's a special branch task that runs all children when stepped.
 The PrioParallel Composite in Ajan acts on the __Selector policy__. If you want to use the __Sequence policy__ please visit [Parallel](https://github.com/aantakli/AJAN-editor/wiki/Parallel)
 
