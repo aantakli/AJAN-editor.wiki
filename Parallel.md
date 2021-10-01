@@ -1,4 +1,6 @@
 ## General
+<a href="https://github.com/aantakli/AJAN-editor/wiki/Parallel"><img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Parallel.png" width="80"></a>
+
 A parallel composite task handles "concurrent" behaviors. It's a special branch task that runs all children when stepped.
 The Parallel Composite in Ajan acts on the __Sequence policy__. If you want to use the __Selector policy__ please visit [PrioParallel](https://github.com/aantakli/AJAN-editor/wiki/PrioParallel)
 
