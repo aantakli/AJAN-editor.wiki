@@ -10,7 +10,8 @@ Further explanation on this Leaf can be found in the [Ajan-Service Documentation
 ## UI
 Contains [Leaf Base UI](https://github.com/aantakli/AJAN-editor/wiki/Leaves#base-properties-ui) 
 
-![Additional QueryDomain UI](https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/QueryDomain_Properties.png "Additional QueryDomain UI")
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Leaves/QueryDomain_Properties.png" width="600" alt="Additional QueryDomain UI">
+
  * *Target Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase the result of this action should be saved in
  * *Select Query: ?requestURI* - Query to load the Behavior Tree with all necessary data. Can be edited by clicking <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Agents/Icons/Edit%20Icon.png" width="25" height="25">. If you want to learn more about this Editor read more about it [here](https://github.com/aantakli/AJAN-editor/wiki/Leaves#editor)
     * *Origin Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase should be used for the following Query 
