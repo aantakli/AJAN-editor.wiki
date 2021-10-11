@@ -14,3 +14,26 @@ Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Compos
 <img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Parallel_Properties.png" width="600" alt="Additional Parallel UI">
 
  * *Join* - Toggle. If ticked the Composite will act as a __Join orchestrator__. If not ticked it will act as a __Resume orchestrator__. Please consult the [GDXAI Documentation](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#parallel) for more information on orchestartors.
+
+## Node Definition
+```TTL
+:Parallel nd:class nd:Composite;
+    nd:name "Parallel";
+    nd:labelType nd:Fixed;
+    rdfs:label "\u21C9";
+    nd:type bt:Parallel;
+    nd:style [
+        a nd:styleDef;
+        nd:color "#FFFFFF";
+        nd:shape nd:Hexagon;
+        nd:padding "600%";
+        nd:paddingTo "width";
+    ] ;
+	nd:parameter [
+		a nd:Parameter;
+		nd:mapsTo bt:join;
+		nd:title "Join";
+		nd:input xsd:boolean ;
+		nd:default "true"^^xsd:boolean;
+	] .
+```
