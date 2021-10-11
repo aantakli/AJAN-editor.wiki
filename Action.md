@@ -19,3 +19,55 @@ Contains [Leaf Base UI](https://github.com/aantakli/AJAN-editor/wiki/Leaves#base
     * *Construct Query*
       * *Origin Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase should be used for the following Query 
       * *Query* - You can quick edit your RDF Query if you do not want to open the editor
+
+## Node definition
+```TTL
+:Action nd:class nd:Leaf;
+    nd:name "Action";
+    nd:labelType nd:Dynamic;
+    rdfs:label "DefaultAction";
+    nd:type bt:Action;
+    nd:style [
+        a nd:StyleDef;
+        nd:color "#FFFEE3";
+        nd:shape nd:Polygon;
+        nd:polygon "[-1, 0, -0.9, 1, 0.9, 1, 1, 0, 0.9, -1, -0.9, -1]";
+        nd:padding "700%";
+        nd:paddingTo "width";
+        nd:icon "icons8-action.png";
+    ];
+    nd:list [
+        a nd:List;
+        nd:mapsTo bt:inputs;
+        nd:title "Action Inputs";
+        nd:parameter [
+            a nd:Parameter;
+            nd:input nd:Query;
+            bt:originBase "true";
+            bt:targetBase "false";
+            nd:title "Construct Query";
+            nd:type bt:ConstructQuery;
+            nd:type bt:Input;
+        ];
+    ];
+    nd:parameter [
+        a nd:Parameter;
+        nd:mapsTo bt:definition;
+        nd:input nd:ACTNDef;
+        nd:title "Definition";
+    ];
+	nd:parameter [
+		a nd:Parameter;
+		nd:mapsTo bt:targetBase;
+		nd:title "Target Base";
+		nd:input nd:Repo ;
+	] ;
+	nd:parameter [
+        a nd:Parameter;
+        nd:mapsTo bt:evaluate;
+        nd:input xsd:boolean;
+        nd:default "true"^^xsd:boolean;
+        nd:title "Evaluate IO";
+    ];
+.
+```
