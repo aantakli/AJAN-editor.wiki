@@ -9,3 +9,19 @@ Further explanation on this Composite can be found in the [Ajan-Service Document
 
 ## UI
 Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Composites#base-properties-ui) 
+
+## Node Definition
+```TTL
+:Sequence nd:class nd:Composite;
+    nd:name "Sequence";
+    nd:labelType nd:Fixed;
+    rdfs:label "\u2B62";
+    nd:type bt:Sequence;
+    nd:style [
+        a nd:styleDef;
+        nd:color "#FFFFFF";
+        nd:shape nd:Hexagon;
+        nd:padding "600%";
+        nd:paddingTo "width";
+    ] .
+```
