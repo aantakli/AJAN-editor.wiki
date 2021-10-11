@@ -9,3 +9,20 @@ Further explanation on this Decorator can be found in the [Ajan-Service Document
 
 ## UI
 Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Decorators#base-properties-ui) 
+
+## Node Definition
+```TTL
+:UntilFail nd:class nd:Decorator;
+    nd:name "UntilFail";
+    nd:labelType nd:Fixed;
+    rdfs:label "\u27F3";
+    nd:type bt:UntilFail;
+    nd:style [
+        a nd:styleDef;
+        nd:color "#ede8ff";
+        nd:labelColor "#C40000";
+        nd:shape nd:Diamond;
+        nd:padding "600%";
+        nd:paddingTo "width";
+    ] .
+```
