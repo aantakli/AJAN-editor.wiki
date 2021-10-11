@@ -17,3 +17,41 @@ Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Decora
    * *Select Query: ? intValue*
       * *Origin Base* - Dropdown Select __Agent-, Execution-, Behavior-, Domain- or Service Knowledge__ for which Knowledgebase should be used for the following Query 
       * *Query* - RDF Query which will be executed by this Decorator an example can be found in the [Ajan-Service Documentation](https://github.com/aantakli/AJAN-service/wiki/SPARQL-BT-Branch-Nodes#example-in-turtlerdf-comments-strat-with--1)
+
+## Node Definition
+```TTL
+:Repeater nd:class nd:Decorator;
+    nd:name "Repeater";
+    nd:labelType nd:Fixed;
+    rdfs:label "\u27F3";
+    nd:type bt:Repeater;
+    nd:style [
+        a nd:styleDef;
+        nd:color "#ede8ff";
+        nd:shape nd:Diamond;
+        nd:padding "600%";
+        nd:paddingTo "width";
+    ] ;
+	nd:parameterSet [
+		a nd:ParameterSet;
+		nd:mapsTo bt:setTimes ;
+		nd:title "Set Times";
+		nd:type bt:IntValue;
+		nd:parameters ([
+				a nd:Parameter;
+				nd:mapsTo bt:intValue;
+				nd:title "Value";
+				nd:input xsd:int ;
+				nd:default "1"^^xsd:int;
+			][
+				a nd:Parameter;
+				nd:mapsTo bt:query;
+				nd:type bt:SelectQuery;
+				nd:title "Select Query: ?intValue";
+				nd:input nd:Query;
+				bt:originBase "true";
+				bt:targetBase "false";
+			]
+		)
+	] .
+```
