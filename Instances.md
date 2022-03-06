@@ -16,4 +16,4 @@ Create running Instances of your Agent-Templates.
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/PSD/Exported/Add%20Modal.png|alt=Add Modal]]
 1. Name of the Template, can be any _String_
 2. Choose the Template by which the Agent should be created
-3. Initial knowledge the Agent should have in form of a RDF Graph
+3. Initial knowledge the Agent should have in form of a RDF Graph (note that this input is limited to about 5000 RDF triples)
