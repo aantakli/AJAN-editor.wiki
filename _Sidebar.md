@@ -100,5 +100,4 @@
   * [Snippets](https://github.com/aantakli/AJAN-editor/wiki/Snippets)
   * [Templates](https://github.com/aantakli/AJAN-editor/wiki/Templates)
   * [Queries](https://github.com/aantakli/AJAN-editor/wiki/Queries)
-
 * [Docker](https://github.com/aantakli/AJAN-editor/wiki/Docker)
