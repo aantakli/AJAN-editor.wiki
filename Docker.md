@@ -57,7 +57,7 @@ Available environment variables:
 
 | Variable      | Description |
 | ------------- | ----------- |
-| Dpf4j_mode    | TODO        |
+| url           | HTTP Endpoint of the rdf repository |
 | DloadTTLFiles | Loading of predefined models with start of AJAN service, this overwrites the existing models in the Triplestore        |
 
 Available volumes:
