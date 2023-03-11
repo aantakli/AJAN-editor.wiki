@@ -67,7 +67,9 @@ To delete an element just select it and press <kbd>del</kbd>. You can also delet
 To rearrange an element just click it and hold the left mouse button and move your cursor to the desired place and release the left mouse button. You can also rearrange multiple elements at once, just select the desired elements, click and hold one of them and drag them to the desired place.
 
 ### Notes
-None connected NOdes will not be saved if you hit save, this is due to the logic as to how the graph is stored internally.
+None connected Nodes will not be saved if you hit save, this is due to the logic as to how the graph is stored internally.
 
 ## Properties
 Here you can edit the properties of the respective [Composite](https://github.com/aantakli/AJAN-editor/wiki/Composites), [Decorator](https://github.com/aantakli/AJAN-editor/wiki/Decorators) or [leaf](https://github.com/aantakli/AJAN-editor/wiki/Leaves). They differ from one component to another, for more information on the specific properties of a component please refer to the specific page of the component.
+
+If the component requires you to define any queries, there the input will be validated by the editor of syntactic correctness. If any error is found the respective query will be outlined red and within the query editor input field will a red dot appear. If that dot is hovered, a message with what is wrong with the query will appear. The node within the editor, will also display a red dot in such a case.
