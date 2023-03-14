@@ -6,15 +6,16 @@
 4. Here you can modify and view the properties of a node either in casual or advanced view. [See more](#properties)
 ## Header
 [[https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Buttons.png|alt=Header]]
-1. Hovering over the file button, a Dropdown will open. You can choose between either exporting or importing single behavior trees (BT) or the entire repository. ! Note that importing a behavior tree with the same name as a currently existing one will overwrite the current BT. The same goes for importing an entire repository which will effect the whole repository. The Editor will warn you about which BTs will be overwritten.
+1. Hovering over the file button, a Dropdown will open. You can choose between either exporting or importing single behavior trees (BT) or the entire repository. ! Note that importing a BT with the same name as a currently existing one will overwrite the current BT. The same goes for importing an entire repository which will effect the whole repository. The Editor will warn you about which BTs will be overwritten.
 2. On Hover Create will pop up a drop open a <a href="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/behavior_create.png?raw=true" target="_blank">dropdown</a> with 3 Options
    1. Create BT - On click it will open up a <a href="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/Add%20Modal.png" target="_blank">modal</a> with one input field, which requires you to enter a name for a new graph, which will be created afterwards.
    2. Clone BT - Will clone your currently opened behavior tree. The newly created behavior tree will have the same name as the currently opened one, with the suffix "_clone"
    3. Generate Agent - Will generate an Agent with default configuration form your current behavior tree
-3. Sort will rearrange the currently selected graph. See <a href="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/Gifs%20Unedited/sorting.gif" target="_blank">here</a> for a better understanding. 
+3. On Hover Create will pop up a drop open a <a href="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/behavior_create.png?raw=true" target="_blank">dropdown</a> with 3 Options
+   1. Delete BT - Deletes the currently selected BT
+   2. Remove Selection - Will remove the currently selected elements. [See more](#graph)
 4. Save you current modifications to the selected graph
-5. Deletes the currently selected graph
-6.  Restores the currently selected graph after you modified it
+5. Sort will rearrange the currently selected graph. See <a href="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/Gifs%20Unedited/sorting.gif" target="_blank">here</a> for a better understanding. 
 ## Graph Manipulation
 In this sidebar you can select the graph you want to work on. You can also drag and drop new components into the currently selected graph, more on that [here](#graph).
 Each of the headings is clickable in collapses into a dropdown to reveal or hide its components.
