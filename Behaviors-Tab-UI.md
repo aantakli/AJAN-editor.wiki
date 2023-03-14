@@ -11,7 +11,7 @@
    1. Create BT - On click it will open up a <a href="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/Add%20Modal.png" target="_blank">modal</a> with one input field, which requires you to enter a name for a new graph, which will be created afterwards.
    2. Clone BT - Will clone your currently opened behavior tree. The newly created behavior tree will have the same name as the currently opened one, with the suffix "_clone"
    3. Generate Agent - Will generate an Agent with default configuration form your current behavior tree
-3. On Hover Create will pop up a drop open a <a href="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/behavior_create.png?raw=true" target="_blank">dropdown</a> with 3 Options
+3. On Hover Create will pop up a drop open a <a href="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/behavior_delete.png" target="_blank">dropdown</a> with 2 Options
    1. Delete BT - Deletes the currently selected BT
    2. Remove Selection - Will remove the currently selected elements. [See more](#graph)
 4. Save you current modifications to the selected graph
@@ -63,7 +63,7 @@ To add a new node to the graph, search the desired element in the [graph manipul
 
 To add a new edge between to nodes hover over the starting node. You will notice a purple circle appearing on the node, hover it and click and hold your left mouse button and move it over the node you want to connect to, than release the left mouse button.
 
-To delete an element just select it and press <kbd>del</kbd>. You can also delete multiple elements at once, if you select all of them and hit <kbd>del</kbd>
+To delete an element just select it and press <kbd>del</kbd>. You can also delete multiple elements at once, if you select all of them and hit <kbd>del</kbd>. Alternatively the "Remove Selection" Button can be used, as described [here](#header).
 
 To rearrange an element just click it and hold the left mouse button and move your cursor to the desired place and release the left mouse button. You can also rearrange multiple elements at once, just select the desired elements, click and hold one of them and drag them to the desired place.
 
@@ -73,4 +73,10 @@ None connected Nodes will not be saved if you hit save, this is due to the logic
 ## Properties
 Here you can edit the properties of the respective [Composite](https://github.com/aantakli/AJAN-editor/wiki/Composites), [Decorator](https://github.com/aantakli/AJAN-editor/wiki/Decorators) or [leaf](https://github.com/aantakli/AJAN-editor/wiki/Leaves). They differ from one component to another, for more information on the specific properties of a component please refer to the specific page of the component.
 
-If the component requires you to define any queries, there the input will be validated by the editor of syntactic correctness. If any error is found the respective query will be outlined red and within the query editor input field will a red dot appear. If that dot is hovered, a message with what is wrong with the query will appear. The node within the editor, will also display a red dot in such a case.
+<img src="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/required_action_properties.png"  width="30%" height="30%">
+
+If the component requires you to define anything, such as queries or events, the input will be validated by the editor. In case of a query, it will also check for of syntactic correctness. If any error is found the respective input field will be outlined red. In case of a query there will also appear a red dot within the query editor input field. If that dot is hovered, a message with what is wrong with the query will appear. 
+
+<img src="https://raw.githubusercontent.com/aantakli/AJAN-editor/feature/wiki/assets/Behaviors/required_action_node.png"  width="30%" height="30%">
+
+The node within the editor, will also display a red dot in such a case.
