@@ -63,3 +63,36 @@ Contains [Composite Base UI](https://github.com/aantakli/AJAN-editor/wiki/Compos
 		)
     ] .
 ```
+## Usage Example
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/Executor%20Usage%20Example.png" width="600">
+
+```SPARQL
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX example: <http://www.example.com/car#>
+
+SELECT ?intValue
+WHERE {
+    ?task rdf:type example:Roadsignal .
+    ?task example:operation ?operation .
+		BIND (IF ( CONTAINS(?operation,"Right Turn"), 1,
+            IF ( CONTAINS(?operation,"Obstacle Left"), 1,
+			IF ( CONTAINS(?operation,"Intersection Right"), 1,
+			IF ( CONTAINS(?operation,"Left Turn"), 2,
+			IF ( CONTAINS(?operation,"Obstacle Right"), 2,
+			IF ( CONTAINS(?operation,"Intersection Left"), 2,
+			IF ( CONTAINS(?operation,"Clear Road"), 3,
+			IF ( CONTAINS(?operation,"Intersection Straight"), 3,
+			IF ( CONTAINS(?operation,"Green Light"), 3,
+			IF ( CONTAINS(?operation,"Red Light"), 4,
+			IF ( CONTAINS(?operation,"Pedestrain"), 4,
+			IF ( CONTAINS(?operation,"Stop Sign"), 4,
+		0)))))))))))) as ?intValue) {
+		SELECT ?task
+		WHERE {
+			?running example:runningTask ?task .
+		}
+	}
+}
+```
+
+This is an exemplary usage of an executor node for a car to decide, wether it should turn either left or right, drive straight or brake. It does this mapping different roadsignals to the respective index of the childnodes of the executor which represent the required task via an actionNode. For example, if the car sees a stop sign, it maps this to 4, the index of the actionNode "Brake".
