@@ -96,3 +96,34 @@ WHERE {
 ```
 
 This is an exemplary usage of an executor node for a car to decide, wether it should turn either left or right, drive straight or brake. It does this mapping different roadsignals to the respective index of the childnodes of the executor which represent the required task via an actionNode. For example, if the car sees a stop sign, it maps this to 4, the index of the actionNode "Brake".
+
+#### Knowledgegraph for this example
+<img src="https://github.com/aantakli/AJAN-editor/blob/feature/wiki/assets/Behaviors/Composites/executor_node_knowledgegraph_.png" width="600">
+
+```turtle
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix example: <http://www.example.com/car#> .
+
+example:task1 rdf:type example:Roadsignal ;
+              example:operation "Right Turn" .
+
+example:task2 rdf:type example:Roadsignal ;
+              example:operation "Left Turn" .
+
+example:task3 rdf:type example:Roadsignal ;
+              example:operation "Clear Road" .
+
+example:task4 rdf:type example:Roadsignal ;
+              example:operation "Red Light" .
+
+example:task5 rdf:type example:Roadsignal ;
+              example:operation "Obstacle Left" .
+
+example:task6 rdf:type example:Roadsignal ;
+              example:operation "Pedestrian" .
+
+example:car1 example:runningTask example:task1 .
+example:car1 example:runningTask example:task3 .
+example:car2 example:runningTask example:task4 .
+example:car2 example:runningTask example:task5 .
+```
